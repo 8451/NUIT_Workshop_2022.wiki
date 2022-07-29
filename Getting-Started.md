@@ -2,7 +2,7 @@
 
 Check your email for an invite link to the Databricks workspace. Click on the invite link, and you will see a prompt - click the blue accept button. 
 
-![](https://raw.githubusercontent.com/CaitlinCasar/NUIT_Workshop_2022/main/assets/img/getting_started/email_prompt.png?token=GHSAT0AAAAAABWZYRZFINGFOK4JINHFCZMOYW64OPA)
+![](https://github.com/8451/NUIT_Workshop_2022/raw/main/assets/img/getting_started/email_prompt.png)
 
 Next, navigate to Databricks [here](https://adb-938446475182395.15.azuredatabricks.net/?o=938446475182395#). 
 
