@@ -17,3 +17,8 @@ as well as developing in a notebook (Jupyter).
 * Guided Exercises Part II (25 mins)
 * 10 min break
 * Individual Exercises (1 hour)
+
+## Resources
+Read about the data we're using for the workshop [here](https://github.com/8451/NUIT_Workshop_2022/blob/main/data/The_Complete_Journey_guide.pdf)!
+Check out our conceptual Spark slides [here](https://github.com/8451/NUIT_Workshop_2022/blob/main/NUIT%20--%20Conceptual%20Spark%20Intro.pdf)!
+
